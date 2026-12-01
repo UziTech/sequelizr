@@ -20,6 +20,9 @@ export function getConfig() {
 				host: seqHost || "localhost",
 				port: seqPort || 3306,
 				dialect: "mysql" as Dialect,
+				dialectOptions: env.SEQ_MYSQL_SERVER_PUBLIC_KEY
+					? {serverPublicKey: env.SEQ_MYSQL_SERVER_PUBLIC_KEY}
+					: undefined,
 				pool: {
 					max: seqPoolMax || 5,
 					idle: seqPoolIdle || 3000,
