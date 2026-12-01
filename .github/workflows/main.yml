@@ -79,7 +79,9 @@ jobs:
           SEQ_PW: sequelizr_test
           SEQ_HOST: localhost
           SEQ_PORT: 3306
-        run: npm run test:mysql
+        run: |
+          export SEQ_MYSQL_SERVER_PUBLIC_KEY="$(docker exec mysql cat /var/lib/mysql/public_key.pem)"
+          npm run test:mysql
 
   MSSQL_Tests:
     name: MSSQL Tests
