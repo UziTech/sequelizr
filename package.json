@@ -62,7 +62,7 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "mysql2": "3.26.1",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.2",
     "tedious": "^20.4.3",
     "tmp-promise": "^3.0.3",
     "typescript": "^6.0.3",
