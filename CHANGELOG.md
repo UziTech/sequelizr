@@ -1,3 +1,10 @@
+## [4.0.6](https://github.com/UziTech/sequelizr/compare/v4.0.5...v4.0.6) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency yargs to ^18.2.1 ([#1263](https://github.com/UziTech/sequelizr/issues/1263)) ([80fedd8](https://github.com/UziTech/sequelizr/commit/80fedd8854d32086a6e863a11fa8609179fa446b))
+
 ## [4.0.5](https://github.com/UziTech/sequelizr/compare/v4.0.4...v4.0.5) (2026-09-21)
 
 
